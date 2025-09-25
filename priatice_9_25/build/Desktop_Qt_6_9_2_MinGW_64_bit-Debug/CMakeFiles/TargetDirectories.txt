@@ -1,0 +1,9 @@
+D:/Qt_workspace/priatice_9_25/build/Desktop_Qt_6_9_2_MinGW_64_bit-Debug/CMakeFiles/priatice_9_25.dir
+D:/Qt_workspace/priatice_9_25/build/Desktop_Qt_6_9_2_MinGW_64_bit-Debug/CMakeFiles/edit_cache.dir
+D:/Qt_workspace/priatice_9_25/build/Desktop_Qt_6_9_2_MinGW_64_bit-Debug/CMakeFiles/rebuild_cache.dir
+D:/Qt_workspace/priatice_9_25/build/Desktop_Qt_6_9_2_MinGW_64_bit-Debug/CMakeFiles/list_install_components.dir
+D:/Qt_workspace/priatice_9_25/build/Desktop_Qt_6_9_2_MinGW_64_bit-Debug/CMakeFiles/install.dir
+D:/Qt_workspace/priatice_9_25/build/Desktop_Qt_6_9_2_MinGW_64_bit-Debug/CMakeFiles/install/local.dir
+D:/Qt_workspace/priatice_9_25/build/Desktop_Qt_6_9_2_MinGW_64_bit-Debug/CMakeFiles/install/strip.dir
+D:/Qt_workspace/priatice_9_25/build/Desktop_Qt_6_9_2_MinGW_64_bit-Debug/CMakeFiles/priatice_9_25_autogen_timestamp_deps.dir
+D:/Qt_workspace/priatice_9_25/build/Desktop_Qt_6_9_2_MinGW_64_bit-Debug/CMakeFiles/priatice_9_25_autogen.dir
